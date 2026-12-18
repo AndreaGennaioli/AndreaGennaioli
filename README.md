@@ -1,7 +1,6 @@
 # Andrea Gennaioli
 
-Computer Engineering student at the University of Bologna, focused on systems programming and security.
-Mostly C on Linux: an emulator and a syscall tracer.
+Computer Engineering student at the University of Bologna, interested in systems programming and low-level.
 
 **Projects**
 - [tinyDLX](https://github.com/AndreaGennaioli/tinyDLX): DLX emulator in C with memory-mapped devices, interrupts and a Python assembler
